@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [1.0.2] - 2026-12-08
+
+### Fixed
+- Settings: the Telegram token check no longer uses `$.trim()`, which jQuery 4 removes (WordPress 7.2 ships jQuery Migrate 3.6 ahead of jQuery 4, planned for WordPress 7.3).
+
+### Changed
+- Tested up to WordPress 7.2 (WooCommerce stays at 11.3: 11.4 is not out yet). Checked against the WordPress 7.2 changes that touch plugins (SVG admin menu and admin bar icons, jQuery Migrate 3.6 ahead of jQuery 4, script loader and REST API changes, client-side media processing).
+
 ## [1.0.1] - 2026-11-17
 
 ### Added
