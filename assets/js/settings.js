@@ -78,7 +78,7 @@
 ( function ( $ ) {
 	'use strict';
 	function update() {
-		var token = $.trim( $( '#tet_notify_telegram_token' ).val() || '' );
+		var token = String( $( '#tet_notify_telegram_token' ).val() || '' ).trim();
 		var ok = /^\d{5,}:[A-Za-z0-9_-]{30,}$/.test( token );
 		$( '.tet-notify-getupdates' )
 			.attr( 'href', ok ? 'https://api.telegram.org/bot' + token + '/getUpdates' : '#' )
